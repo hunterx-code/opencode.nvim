@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.11.0](https://github.com/nickjvandyke/opencode.nvim/compare/v0.10.2...v0.11.0) (2026-06-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* **api:** public `prompt` and `ask` no longer accept an `opts` (only used for context). public methods no longer return their promises.
+* **server:** `server.toggle` and `server.stop` config options and their corresponding public API methods are removed. the bundled terminal manager is removed and the default `server.start` now uses native `term://`. for toggle behavior, see the README section on user-land alternatives using e.g. `snacks.terminal`. sorry for the inconvenience!
+
+### Features
+
+* **context:** return inline text for buffers not backed by a file ([248208f](https://github.com/nickjvandyke/opencode.nvim/commit/248208f73d973736d8f59d9a2e7b7cf43b1179ba))
+* **select:** remove session.share default, shorten descs ([bc21b03](https://github.com/nickjvandyke/opencode.nvim/commit/bc21b034e75522d5b62c418d7ff945eb83f542d5))
+* **server:** drop `stop` and `toggle`, simplify `start` to native `term://` ([a7c4dd7](https://github.com/nickjvandyke/opencode.nvim/commit/a7c4dd70f80c87380244af826c2e870bd8fb2ec3))
+
+
+### Bug Fixes
+
+* **lsp:** duplicated filepath on diagnostic code action prompt ([db9b870](https://github.com/nickjvandyke/opencode.nvim/commit/db9b8706834b9a8b802aef68aaed741e487e64f2))
+
+
+### Code Refactoring
+
+* **api:** thread server through modules and call internal modules directly ([a751647](https://github.com/nickjvandyke/opencode.nvim/commit/a751647a9c9cb927a7e105a88eee9ffce2ec6c69))
+
 ## [0.10.2](https://github.com/nickjvandyke/opencode.nvim/compare/v0.10.1...v0.10.2) (2026-06-04)
 
 
